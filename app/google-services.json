@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "357916814675",
+    "project_id": "proyecto9-fdeee",
+    "storage_bucket": "proyecto9-fdeee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:357916814675:android:f92a43d5dad945912845a6",
+        "android_client_info": {
+          "package_name": "mx.edu.itesca.practica9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYRtc2GkRrSa9Rj9a0BAs3RULZNiyXwsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
